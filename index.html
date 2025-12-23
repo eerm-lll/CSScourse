@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сергей Лазарев — CSS</title>
+
+  <img
+  src="lazarev.jpg"
+  alt="Сергей Лазарев"
+  class="img-fluid rounded-circle mb-3"
+/>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    
+    .internal-style {
+      color: darkblue;
+      font-style: italic;
+    }
+
+    .box-model-demo {
+      margin: 20px 0;
+      padding: 10px;
+      border: 1px dashed #333;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <h1 style="background-color: #f0f0f0; padding: 15px; border-radius: 6px;">
+    Сергей Лазарев
+  </h1>
+
+  <div class="container">
+
+    <h2>Об исполнителе</h2>
+    <p>
+      Сергей Лазарев — российский певец, актёр и телеведущий.
+      Широкую известность получил как участник группы Smash!!,
+      а затем как успешный сольный артист.
+    </p>
+
+    <p class="highlight">
+      Представлял Россию на конкурсе «Евровидение» в 2016 и 2019 годах
+    </p>
+
+    <h3 id="main-heading">Музыкальная карьера</h3>
+
+    <div data-category="main" class="attr-demo">
+      Поп-музыка, электронная музыка, сценические шоу
+    </div>
+
+    <div class="group-selector-demo">
+      <span>Певец</span>
+      <p>Актёр</p>
+    </div>
+
+    <div class="combinators-demo">
+      <h3>Интересные факты</h3>
+
+      <div class="parent">
+        <p>Многократный лауреат музыкальных премий</p>
+        <div>
+          <p>Активно гастролирует по России и за рубежом</p>
+        </div>
+      </div>
+
+      <div class="sibling-demo">
+        <p class="grid">Евровидение</p>
+        <p>2016 год — 3 место</p>
+        <p>2019 год — 3 место</p>
+      </div>
+    </div>
+
+    <div class="box-model-demo">
+      <h3>Интересные факты</h3>
+
+      <div class="standard-box">
+        <p>В январе 2025 года артист значительно поднял цены за свои выступления: стоимость его концерта — 8,5 млн рублей.</p>
+      </div>
+
+      <div class="border-box">
+        <p>В апреле Лазарев вернулся в проект «Ну-ка, все вместе! Хором!», сохранив за собой место лидера сотни.</p>
+      </div>
+    </div>
+
+    <div class="display-demo">
+      <h3>Семья</h3>
+
+      <div class="block-element">В числе заметных романов Сергея Лазарева — отношения с телеведущей Лерой Кудрявцевой (с 2008 по 2012 год).</div>
+      <span class="inline-element">Сын Никита</span>
+      <span class="inline-element">Дочь Анна</span>
+
+      <div class="inline-block-element">НЕ ЖЕНАТ</div>
+      <div class="inline-block-element">ЛЮБИТ ДЕТЕЙ</div>
+    </div>
+
+    <div class="text-styling-demo">
+      <h3>Ассоциации</h3>
+
+      <p class="text-color">Поп-исполнитель с ярким стилем</p>
+      <p class="text-size">Выступает на крупнейших сценах</p>
+      <p class="text-bold">Популярен среди широкой аудитории</p>
+      <p class="text-italic">Известен своими шоу</p>
+      <p class="text-uppercase">сцена и музыка</p>
+      <p class="text-capitalize">музыкальная карьера</p>
+      <p class="text-underline">Многократный номинант</p>
+      <p class="text-line-through">Стереотипы</p>
+
+      <div class="text-align-demo">
+        <p class="text-left">Самый</p>
+        <p class="text-center">Лучший</p>
+        <p class="text-right">Артист России</p>
+        <p class="text-justify">
+          Сергей Лазарев активно развивается как артист и постоянно
+          экспериментирует с музыкальными стилями.
+        </p>
+      </div>
+
+      <p class="line-height-demo">
+        Музыка сопровождает его карьеру на протяжении многих лет.<br>
+        Он активно взаимодействует с аудиторией.<br>
+        Его концерты отличаются масштабом.
+      </p>
+    </div>
+
+    <p class="internal-style">
+      Этот текст оформлен с помощью внутреннего CSS
+    </p>
+
+  </div>
+
+</body>
+</html>
